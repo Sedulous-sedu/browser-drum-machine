@@ -74,7 +74,7 @@ Perfect for:
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/browser-drum-machine.git
+git clone https://github.com/Sedulous-sedu/browser-drum-machine.git
 
 # Navigate to project
 cd browser-drum-machine
